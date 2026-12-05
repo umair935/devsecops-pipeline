@@ -9,7 +9,10 @@ FROM python:3.13-slim
 RUN apt-get update && apt-get upgrade -y --no-install-recommends \
     && rm -rf /var/lib/apt/lists/* \
     && useradd --create-home --uid 10001 app \
-    && mkdir /data && chown app /data
+    && mkdir /data && chown app /data \
+    # pip and setuptools are not needed at runtime, and their vendored
+    # packages (urllib3, msgpack) were the only findings in the image scan
+    && python -m pip uninstall --yes --root-user-action=ignore pip setuptools
 WORKDIR /srv
 COPY --from=deps /install /usr/local
 COPY app/ app/
