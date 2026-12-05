@@ -88,7 +88,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Scan the Dockerfile
-        uses: aquasecurity/trivy-action@0.29.0
+        uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
         with:
           scan-type: config
           scan-ref: .
@@ -104,7 +104,7 @@ jobs:
           tags: ${{ env.IMAGE }}:${{ github.sha }}
 
       - name: Scan the image for vulnerabilities
-        uses: aquasecurity/trivy-action@0.29.0
+        uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
         with:
           image-ref: ${{ env.IMAGE }}:${{ github.sha }}
           format: sarif
@@ -117,7 +117,7 @@ jobs:
           sarif_file: trivy.sarif
           category: trivy-image
       - name: Fail on fixable critical or high vulnerabilities
-        uses: aquasecurity/trivy-action@0.29.0
+        uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
         with:
           image-ref: ${{ env.IMAGE }}:${{ github.sha }}
           exit-code: "1"
