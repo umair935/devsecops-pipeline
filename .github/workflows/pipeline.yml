@@ -130,8 +130,8 @@ jobs:
           docker run -d --name app -p 8000:8000 -e API_KEY=ci-key ${{ env.IMAGE }}:${{ github.sha }}
           for i in $(seq 1 20); do curl -fsS localhost:8000/health && break; sleep 1; done
           curl -fsS -X POST localhost:8000/links -H 'X-API-Key: ci-key' -H 'Content-Type: application/json' \
-            -d '{"url":"https://github.com","code":"gh"}'
-          test "$(curl -s -o /dev/null -w '%{http_code}' localhost:8000/gh)" = 302
+            -d '{"url":"https://github.com","code":"github"}'
+          test "$(curl -s -o /dev/null -w '%{http_code}' localhost:8000/github)" = 302
           docker rm -f app
 
       - name: Generate SBOM
