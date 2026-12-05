@@ -6,7 +6,7 @@ A GitHub Actions pipeline that treats security checks as part of the build: stat
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 ![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=flat&logo=aquasecurity&logoColor=white)
 ![Sigstore](https://img.shields.io/badge/signed%20with-Sigstore-2E3B4E?style=flat)
-![Python](https://img.shields.io/badge/Python-3.13-3776AB?style=flat&logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.15-3776AB?style=flat&logo=python&logoColor=white)
 
 ## Pipeline
 
