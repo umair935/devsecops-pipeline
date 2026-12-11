@@ -8,6 +8,18 @@ A GitHub Actions pipeline that treats security checks as part of the build: stat
 ![Sigstore](https://img.shields.io/badge/signed%20with-Sigstore-2E3B4E?style=flat)
 ![Python](https://img.shields.io/badge/Python-3.15-3776AB?style=flat&logo=python&logoColor=white)
 
+<p align="center"><img src="docs/images/poster.jpg" alt="devsecops-pipeline overview" width="460"></p>
+
+## Screenshots
+
+<p>
+  <img src="docs/images/01-four-checks-then-the-build.jpg" alt="Four checks, then the build" width="49%">
+  <img src="docs/images/02-what-stops-the-build.jpg" alt="What stops the build" width="49%">
+  <img src="docs/images/03-signed-without-storing-any-keys.jpg" alt="Signed without storing any keys" width="49%">
+  <img src="docs/images/04-the-published-image.jpg" alt="The published image" width="49%">
+  <img src="docs/images/05-kept-up-to-date-on-its-own.jpg" alt="Kept up to date on its own" width="49%">
+</p>
+
 ## Pipeline
 
 ```mermaid
